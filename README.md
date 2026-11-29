@@ -1,2 +1,12 @@
-# Mod-fus-o-among-uss
-Projeto de desenvolvimento do MOD FUSÃO para among Us,com habilidades especiais e fusão de personagens 
+# MOD FUSÃO
+
+Mod de Among Us com fusões de personagens e habilidades especiais.
+
+## Primeira fusão
+METAVÍBORA
+
+## Segunda fusão
+METAFANTASMA
+
+## Desenvolvedor
+Lucas

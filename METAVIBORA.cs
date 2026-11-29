@@ -1,10 +1,13 @@
 // MOD FUSÃO
-// Primeira fusão: METAVÍBORA
+// METAVÍBORA
 
 public class MetaVibora
 {
     public string Nome = "METAVÍBORA";
 
-    public bool PodeSeTransformar = true;
+    public string BotaoEspecial = "TRANSFORMAR";
+
+    public bool PodeCopiarAparencia = true;
+
     public bool PoderDeVibora = true;
 }

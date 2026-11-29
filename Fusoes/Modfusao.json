@@ -1,0 +1,16 @@
+{
+  "nome": "MOD FUSÃO",
+  "jogo": "Among Us",
+  "fusoes": [
+    {
+      "nome": "METAVÍBORA",
+      "transformacao": true,
+      "poder_de_vibora": true
+    },
+    {
+      "nome": "METAFANTASMA",
+      "copiar_aparencia": true,
+      "invisibilidade": true
+    }
+  ]
+}
